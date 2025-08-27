@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jono's Automotive</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-title">
+            <img id="car-logo" src="img/car-logo.png" alt="Car Logo">
+            <h1>Jono's Automotive&trade;</h1>
+        </div>
+        <h2>Jagonya artikel dan info menarik seputar mobil-mobil sports dan hyper</h2>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li>
+                    <a href="#" onclick="toggleDropdown(event)">Artikel ▼</a>
+                    <ul id="dropdown">
+                        <li><a href="#">Ferrari</a></li>
+                        <li><a href="#">Lamborghini</a></li>
+                        <li><a href="#">Porsche</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content">
+            <article>
+                <div class="ferrari">
+                    <img src="img/ferrari-1-v1.jpg" alt="Ferrari 488 GTB v1">
+                    <img src="img/ferrari-1-v2.jpg" alt="Ferrari 488 GTB v2">
+                </div>
+                <h2>Ferrari 488 GTB</h2>
+                <p>
+                    Ferrari 488 GTB merupakan salah satu mobil sport dengan mesin V8 Twin-Turbo
+                    yang menghasilkan tenaga lebih dari 660 hp. Mobil ini menawarkan performa luar biasa
+                    dan desain aerodinamis khas Ferrari.
+                </p>
+                <p>
+                    Dengan akselerasi 0-100 km/jam dalam waktu kurang dari 3 detik,
+                    488 GTB adalah pilihan sempurna bagi pecinta kecepatan dan kemewahan.
+                </p>
+                <button class="btn">Baca Selengkapnya</button>
+            </article>
+
+            <article>
+                <div class="ferrari">
+                    <img src="img/ferrari-2-v1.jpg" alt="Ferrari SF90 Stradale v1">
+                    <img src="img/ferrari-2-v2.jpg" alt="Ferrari SF90 Stradale v2">
+                </div>
+                <h2>Ferrari SF90 Stradale</h2>
+                <p>
+                    Ferrari SF90 Stradale adalah supercar hybrid pertama dari Ferrari dengan total tenaga 986 hp dari
+                    kombinasi mesin V8 dan tiga motor listrik.
+                </p>
+                <p>
+                    Teknologi canggih dan performa luar biasa membuat SF90 Stradale menjadi simbol inovasi Ferrari di
+                    era modern.
+                </p>
+                <button class="btn">Baca Selengkapnya</button>
+            </article>
+
+
+            <article>
+                <div class="ferrari">
+                    <img src="img/ferrari-3-v1.jpg" alt="Ferrari F8 Tributo v1">
+                    <img src="img/ferrari-3-v2.jpg" alt="Ferrari F8 Tributo v2">
+                </div>
+                <h2>Ferrari F8 Tributo</h2>
+                <p>
+                    Ferrari F8 Tributo adalah penerus 488 GTB dengan mesin V8 3.9L Twin-Turbo yang menghasilkan 710 hp.
+                    Mobil ini menawarkan kombinasi sempurna antara performa, efisiensi, dan desain aerodinamis terbaru
+                    dari Ferrari.
+                </p>
+                <p>
+                    F8 Tributo mampu berakselerasi dari 0-100 km/jam dalam waktu 2,9 detik, menjadikannya salah satu
+                    supercar tercepat di kelasnya.
+                </p>
+                <button class="btn">Baca Selengkapnya</button>
+            </article>
+        </div>
+
+        <aside>
+            <img src="img/profile.jpg" alt="Profile Picture">
+            <h3>Profile</h3>
+            <p><strong>Nama:</strong> Jonathan Alvin (Jono)</p>
+            <p><strong>Profesi:</strong> Mahasiswa - Universitas Kristen Petra</p>
+            <p><strong>Hobi:</strong> Otomotif, Billiard, Game</p>
+            <br>
+            <hr>
+            <h4>About Me</h4>
+            Halo, nama saya Jonathan. Saat ini lagi aktif ikut program di Dicoding buat nambah skill dan pengalaman,
+            terutama di dunia teknologi dan coding. Seneng banget bisa belajar hal baru dan ketemu banyak orang dengan
+            minat yang sama. Semoga dari sini bisa terus berkembang dan dapat insight baru.
+            <br>
+            <br>
+            <hr>
+            <h4>Social Media</h4>
+            <ul class="icon-sosmed">
+                <li>
+                    <a href="https://www.instagram.com/fankui.fk4/">
+                        <img src="img/instagram.png" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://facebook.com/">
+                        <img src="img/facebook.png" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/in/jonathan-alvin-97a32a368/">
+                        <img src="img/linkedin.png" alt="LinkedIn">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/">
+                        <img src="img/youtube.png" alt="YouTube">
+                    </a>
+                </li>
+            </ul>
+        </aside>
+    </main>
+
+
+    <footer>
+        <p>&copy; 2025 Jono's Automotive All Rights Reserved</p>
+    </footer>
+
+
+    <script>
+        function toggleDropdown(event) {
+            event.preventDefault();
+            const dropdown = document.getElementById("dropdown");
+            dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+        }
+    </script>
+
+</body>
+
+</html>
